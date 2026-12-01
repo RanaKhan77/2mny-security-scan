@@ -96,3 +96,9 @@ Need more than headers and TLS?
 ## 📄 License
 
 [MIT](LICENSE) — free for personal and commercial use.
+
+## Questions & extending
+
+- [Writing a custom scanner plugin (Community Edition)](https://github.com/RanaKhan77/Website-Vulnerability-Scanner/discussions/23) - plugin anatomy, registration and the contribution bar
+- [Adding a new OSINT source](https://github.com/RanaKhan77/Exposure-Check-OSINT/discussions/7) - the source contract, evidence URLs and rate-limit rules
+- Use the **Q&A** discussion category on each repo for further questions
