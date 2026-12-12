@@ -77,21 +77,21 @@ That's it. Every PR gets a comment like this:
 
 ## 💡 Why free?
 
-This action is the CI-sized tip of a much bigger iceberg. The same team runs [**2mny.com**](https://2mny.com) — a full security scanning platform with **328 scanner modules** (community edition: 218) and a hosted scanner suite (including the 218 open-source Community Edition modules: SQLi, XSS, SSRF, SSTI, subdomain takeover, CMS deep-dives, TLS analysis, OSINT exposure checks). The GitHub Action is our way of putting basic hygiene checks where developers actually work — in the PR.
+This action is the CI-sized tip of a much bigger iceberg. The same team runs [**2mny.com**](https://2mny.com) — a full security scanning platform with **339 scanner modules** (community edition: 218) and a hosted scanner suite (including the 218 open-source Community Edition modules: SQLi, XSS, SSRF, SSTI, subdomain takeover, CMS deep-dives, TLS analysis, OSINT exposure checks). The GitHub Action is our way of putting basic hygiene checks where developers actually work — in the PR.
 
 **The open-source family:** [Website Vulnerability Scanner CE](https://github.com/RanaKhan77/Website-Vulnerability-Scanner) (218 deterministic modules) · [Exposure-Check-OSINT](https://github.com/RanaKhan77/Exposure-Check-OSINT) (self-hosted breach & exposure checker — 323 keyless site checks) · [awesome-cyber-security-heaven](https://github.com/RanaKhan77/awesome-cyber-security-heaven) (1535 curated free security tools).
 
 Need more than headers and TLS?
 
 - 🧰 **Self-host the full engine:** [Website-Vulnerability-Scanner](https://github.com/RanaKhan77/Website-Vulnerability-Scanner) — 218 deterministic modules, Apache-2.0
-- ☁️ **Managed scans + professional CVSS-scored PDF reports:** [2m2mny.com](https://2mny.com)
+- ☁️ **Managed scans + professional CVSS-scored PDF reports:** [2m[2mny.com](https://2mny.com)
 - 📚 **1535 curated free security tools:** [Awesome Cyber Security Heaven](https://github.com/RanaKhan77/awesome-cyber-security-heaven)
 
 ## 🤝 Family
 
 - [Website-Vulnerability-Scanner](https://github.com/RanaKhan77/Website-Vulnerability-Scanner) — the full open-source scanning suite this action is built from
 - [awesome-cyber-security-heaven](https://github.com/RanaKhan77/awesome-cyber-security-heaven) — 1535 license-verified free security tools across 14 realms
-- [2m2mny.com](https://2mny.com) — the hosted platform
+- [2m[2mny.com](https://2mny.com) — the hosted platform
 
 ## 📄 License
 
